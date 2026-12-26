@@ -1,9 +1,9 @@
 # Development Home Assistant: fake devices to switch by hand.
-# No `default_config:` on purpose: it loads `my`, which sends the OAuth
-# sign-in back through my.home-assistant.io. Without it Home Assistant uses
-# its own http://127.0.0.1:8123/auth/external/callback, which the local API
-# accepts. Open HA at 127.0.0.1, not localhost: the OAuth server allows plain
-# HTTP redirects only for loopback IPs.
+# `my` is on, as in a normal install: the OAuth sign-in comes back through
+# my.home-assistant.io (accepted by both the local and the production API).
+# Without it Home Assistant uses http://127.0.0.1:8123/auth/external/callback,
+# which only the local API accepts. Open HA at 127.0.0.1, not localhost.
+my:
 frontend:
 config:
 history:
