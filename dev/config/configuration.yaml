@@ -1,0 +1,34 @@
+# Development Home Assistant: fake devices to switch by hand.
+# No `default_config:` on purpose: it loads `my`, which sends the OAuth
+# sign-in back through my.home-assistant.io. Without it Home Assistant uses
+# its own http://127.0.0.1:8123/auth/external/callback, which the local API
+# accepts. Open HA at 127.0.0.1, not localhost: the OAuth server allows plain
+# HTTP redirects only for loopback IPs.
+frontend:
+config:
+history:
+logbook:
+system_health:
+
+logger:
+  default: info
+  logs:
+    custom_components.space_between_leaves: debug
+
+input_boolean:
+  grow_light_monstera:
+    name: Grow light (monstera)
+    icon: mdi:lightbulb
+  heat_mat_seedlings:
+    name: Heat mat (seedlings)
+    icon: mdi:heating-coil
+  watering_pump:
+    name: Watering pump
+    icon: mdi:water-pump
+  # Ordinary home devices that should never reach Space Between Leaves unless shared.
+  living_room_light:
+    name: Living room light
+    icon: mdi:ceiling-light
+  coffee_machine:
+    name: Coffee machine
+    icon: mdi:coffee-maker

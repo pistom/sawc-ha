@@ -1,0 +1,17 @@
+# Local Home Assistant for developing the integration (Linux), on its own.
+# With the Space Between Leaves stack (~/sawc/sawc2) it already runs as its
+# `homeassistant` service; don't start both (same port 8123, same config).
+#   docker compose -f dev/docker-compose.yml up
+# Host networking: http://localhost:4201 (the local API) means the same thing
+# to the browser and to Home Assistant, which the OAuth sign-in needs.
+# Open http://127.0.0.1:8123, create the owner account, add
+# "Space Between Leaves" and enter http://localhost:4201 under Advanced.
+services:
+  homeassistant:
+    image: ghcr.io/home-assistant/home-assistant:stable
+    network_mode: host
+    volumes:
+      - ./config:/config
+      - ../custom_components:/config/custom_components:ro
+    environment:
+      TZ: Europe/Warsaw

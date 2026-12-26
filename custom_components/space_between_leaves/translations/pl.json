@@ -1,0 +1,70 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Space Between Leaves",
+        "description": "Zaloguj się na konto Space Between Leaves, żeby zapisywać, kiedy pracują Twoje lampy, grzałki i pompy.",
+        "sections": {
+          "advanced": {
+            "name": "Zaawansowane",
+            "description": "Zmień go tylko dla serwera testowego.",
+            "data": {
+              "api_url": "Adres API"
+            }
+          }
+        }
+      },
+      "pick_implementation": {
+        "title": "Wybierz metodę uwierzytelniania"
+      },
+      "reauth_confirm": {
+        "title": "Ponownie uwierzytelnij integrację",
+        "description": "Połączenie ze Space Between Leaves zostało usunięte albo wygasło. Zaloguj się ponownie, żeby dalej zapisywać pracę urządzeń."
+      },
+      "entities": {
+        "title": "Udostępniane urządzenia",
+        "description": "Wybierz lampy, grzałki, pompy i inne urządzenia, które może widzieć Space Between Leaves. Wysyłane są tylko one i ich włączenia/wyłączenia; nic innego nie opuszcza Home Assistanta.",
+        "data": {
+          "entities": "Urządzenia",
+          "allow_control": "Pozwól sterować z aplikacji"
+        },
+        "data_description": {
+          "entities": "Możesz to zmienić później w opcji Konfiguruj.",
+          "allow_control": "Pozwala Space Between Leaves włączać i wyłączać te urządzenia (np. pompę albo lampę ze strony rośliny)."
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "Konto jest już skonfigurowane",
+      "already_in_progress": "Konfiguracja jest już w toku",
+      "oauth_error": "Otrzymano nieprawidłowe dane tokena.",
+      "oauth_failed": "Błąd podczas uzyskiwania tokena dostępu.",
+      "oauth_timeout": "Przekroczono limit czasu uzyskiwania tokena OAuth.",
+      "oauth_unauthorized": "Błąd autoryzacji OAuth podczas uzyskiwania tokena dostępu.",
+      "missing_configuration": "Komponent nie jest skonfigurowany. Postępuj zgodnie z dokumentacją.",
+      "authorize_url_timeout": "Przekroczono limit czasu generowania adresu autoryzacji.",
+      "no_url_available": "Brak dostępnego adresu URL. Informacje o tym błędzie znajdziesz w pomocy.",
+      "user_rejected_authorize": "Połączenie konta zostało odrzucone.",
+      "reauth_successful": "Ponowne uwierzytelnienie powiodło się",
+      "wrong_account": "Zaloguj się na to samo konto Space Between Leaves co wcześniej."
+    },
+    "create_entry": {
+      "default": "Połączono. W aplikacji Space Between Leaves otwórz Urządzenia › + › Home Assistant i przypisz udostępnione urządzenia do roślin."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Udostępniane urządzenia",
+        "description": "Do Space Between Leaves trafiają tylko te urządzenia i ich włączenia/wyłączenia.",
+        "data": {
+          "entities": "Urządzenia",
+          "allow_control": "Pozwól sterować z aplikacji"
+        },
+        "data_description": {
+          "allow_control": "Pozwala Space Between Leaves włączać i wyłączać te urządzenia (np. pompę albo lampę ze strony rośliny)."
+        }
+      }
+    }
+  }
+}

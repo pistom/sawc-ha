@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.coverage
+# Home Assistant dev instance state
+dev/config/*
+!dev/config/configuration.yaml
+
+# Local dev Home Assistant owner password (stays on this machine)
+dev/DEV_ACCOUNT.md
