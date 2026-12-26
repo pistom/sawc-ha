@@ -40,6 +40,8 @@ Requires Docker and Python 3.14.
 ```sh
 python3 -m venv .venv
 .venv/bin/pip install -r requirements_test.txt ruff
+# match Home Assistant's pinned versions (habluetooth)
+.venv/bin/pip install -c .venv/lib/python3.*/site-packages/homeassistant/package_constraints.txt habluetooth
 .venv/bin/pytest
 .venv/bin/ruff check . && .venv/bin/ruff format --check .
 ```

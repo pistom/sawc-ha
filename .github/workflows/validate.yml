@@ -30,5 +30,7 @@ jobs:
         with:
           python-version: "3.14"
       - run: pip install -r requirements_test.txt ruff
+      # Match Home Assistant's pinned dependencies (newer habluetooth breaks its test plugin).
+      - run: pip install -c "$(python -c 'import homeassistant, os; print(os.path.join(os.path.dirname(homeassistant.__file__), "package_constraints.txt"))')" habluetooth
       - run: ruff check . && ruff format --check .
       - run: pytest -q
